@@ -20,6 +20,8 @@ import matplotlib.pyplot as plt
 from sklearn import svm, datasets
 
 import os
+import utils.transport
+import utils.session
 def train ():
     train_path = args['train_path']
     test_path = args['test_path']
